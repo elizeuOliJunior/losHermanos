@@ -1,0 +1,20 @@
+{
+  "name": "los-hermanos-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site institucional do Los Hermanos — Lanches Naturais em Valinhos, SP.",
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public",
+    "build": "echo 'Site estático — sem etapa de build necessária.'"
+  },
+  "keywords": [
+    "los-hermanos",
+    "lanches-naturais",
+    "valinhos",
+    "landing-page",
+    "static-site"
+  ],
+  "author": "Daniel, Samuel, Enzo & Vicente",
+  "license": "UNLICENSED"
+}
